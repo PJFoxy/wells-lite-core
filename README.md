@@ -239,11 +239,26 @@ Later phases will expand the dataset dramatically and relax freezing.
 
 See `pyproject.toml` / `requirements.txt` (to be expanded).
 
-## Contributing / Research
+## 🤝 Get Involved
 
-This is an ambitious research project. Issues and PRs that improve numerical stability, add clean physics priors, or improve observability/interpretability are especially welcome in early phases.
+Wells Lite Core is an open research project. We welcome contributors at every level — from high-level ideas to code, experiments, documentation, and visualizations.
+
+- **Start here**: Read the [pinned Welcome issue](https://github.com/PJFoxy/wells-lite-core/issues/1) (once created) for vision, status, and how to contribute.
+- **Documentation**: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), module `README.md` files under `wells_core/`, and the [whitepaper](docs/Wells_Lite_Core_Whitepaper.md).
+- **Code of Conduct & Process**: See [CONTRIBUTING.md](CONTRIBUTING.md).
+- **Examples**: See [examples/](examples/) (expanding).
+
+**Especially valuable right now**:
+- Better diagnostics and visualization of the metric / geodesics / scattering
+- Training experiments and physics-residual ablations
+- Clarifying documentation and figures
+- Numerical stability improvements in the integrator
 
 When in doubt, add geometric/causal structure rather than generic neural capacity.
+
+## Contributing / Research (Historical Note)
+
+This is an ambitious research project. Issues and PRs that improve numerical stability, add clean physics priors, or improve observability/interpretability are especially welcome in early phases.
 
 ## License / Provenance
 
