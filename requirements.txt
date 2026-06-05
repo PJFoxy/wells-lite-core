@@ -1,0 +1,17 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Phillip Fox
+#
+# Core
+torch>=2.0
+transformers>=4.30
+hnswlib
+tiktoken
+numpy
+
+# Serving
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Optional but recommended for full features
+# scikit-learn   # deep-sleep consolidation (DBSCAN)
