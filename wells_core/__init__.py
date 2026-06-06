@@ -39,7 +39,7 @@ from wells_core.utils.tuning import TuningSweeper, auto_calibrate
 # Phase 2 training
 from wells_core.training import PhysicsTrainer, combined_physics_loss, lm_cross_entropy, physics_residual_loss
 
-__version__ = "0.2.0-phase1"
+__version__ = "0.1.0"
 
 __all__ = [
     "WellsLiteCore",

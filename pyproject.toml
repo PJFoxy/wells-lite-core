@@ -7,7 +7,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "wells-lite-core"
-version = "0.2.0-phase1"
+version = "0.1.0"
 description = "Wells Lite Core — a pure physics-native foundation model (zero transformers, zero attention)"
 readme = "README.md"
 requires-python = ">=3.10"
